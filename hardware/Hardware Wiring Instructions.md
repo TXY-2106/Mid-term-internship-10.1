@@ -15,7 +15,7 @@ ESP32 Type-C
    └── VIN ──► SD module +5
 GND: all common ground
 
-STM32 3V3 ──► DS3231 VCC, four 10k pull-ups
+STM32 3V3 ──► DS3231 VCC, four 4.7k pull-ups
 ```
 
 - Do not plug in the STM32 Type-C port; do not connect the ESP32 3V3 and STM32 3V3 in parallel.
@@ -53,7 +53,7 @@ PB12–PB15, PA4–PA7, PB6–PB7 and PA2–PA3 map to GPIO, SPI1, I2C1 and USAR
 | Queue 50% | 5V | GND | PB14 |
 | Queue 100% | 5V | GND | PB15 |
 
-Add a **10k pull-up to 3.3V** on each black wire; NPN normally open, active low.
+Add a **4.7k pull-up to 3.3V** on each black wire (4.7–10 kΩ all work; 4.7 kΩ is used, 10 kΩ in one repair); NPN normally open, active low.
 
 **Pull-up value**: anything from 4.7–10 kΩ works, and **the closer to 4.7 kΩ the better**. The E18 is an NPN open-collector output — it can only pull the line low, so the resistor and the cable capacitance form an RC network. A smaller resistor gives a steeper edge and better noise immunity.
 
