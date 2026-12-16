@@ -146,3 +146,16 @@ E18 队列 ×2 ─┘      │
 - [制版文件（Gerber / 3D 渲染 / PCB 预览）](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/hardware/制版文件)
 
 </details>
+
+<details>
+<summary><b>5. 固件</b></summary>
+
+固件按「纯逻辑 / 目标固件 / 网关 / 测试」分层，`core/` 不依赖硬件，可在 PC 上直接编译与单元测试。
+
+- [固件总览](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware) —— 目录结构、数据流、串口协议、构建步骤
+- [core/ 判定逻辑](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/core) —— 双束判向、三级分级、7 天历史预测、CRC8 帧编解码
+- [STM32 目标固件](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/stm32) —— Keil MDK5，1 kHz 采样、CSV 日志、历史落盘
+- [ESP32 网关](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/esp32/qsm_monitor) —— Arduino 草图工程，网页仪表板与命令帧
+- [单元测试](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/tests) —— gcc + make，690 项断言，无需硬件
+
+</details>
