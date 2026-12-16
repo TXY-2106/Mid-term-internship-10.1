@@ -146,10 +146,3 @@ E18 队列 ×2 ─┘      │
 - [制版文件（Gerber / 3D 渲染 / PCB 预览）](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/hardware/制版文件)
 
 </details>
-
-<details>
-<summary><b>5. 文档索引</b></summary>
-
-- [文档总索引](https://github.com/TXY-2106/Mid-term-internship-10.1/blob/main/docs/README.md)
-
-</details>
