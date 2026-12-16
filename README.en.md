@@ -146,3 +146,16 @@ The 32 GB card is used because one was already available, not because that capac
 - [Fabrication files (Gerber / 3D render / PCB preview)](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/hardware/制版文件)
 
 </details>
+
+<details>
+<summary><b>5. Firmware</b></summary>
+
+The firmware is split into pure logic / target firmware / gateway / tests; `core/` has no hardware dependency and runs unit tests directly on a PC.
+
+- [Firmware overview](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware) — layout, data flow, serial protocol, build steps
+- [core/ decision logic](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/core) — dual-beam direction, three-level grading, 7-day history prediction, CRC8 framing
+- [STM32 target firmware](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/stm32) — Keil MDK5, 1 kHz sampling, CSV logging, history persistence
+- [ESP32 gateway](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/esp32/qsm_monitor) — Arduino sketch, dashboard and command frames
+- [Unit tests](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/firmware/tests) — gcc + make, 690 assertions, no hardware needed
+
+</details>
