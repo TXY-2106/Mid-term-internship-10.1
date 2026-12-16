@@ -8,7 +8,7 @@
 
 > UL–LICHPU Smart Campus Living Lab · Student Project · 15 ECTS · 12-week delivery cycle
 >
-> Current stage: prototype integrated and under field validation (infrared beam counting + STM32 edge acquisition + ESP32 connectivity + historical headcount prediction)
+> Current stage: Completed
 
 > Click a section title to expand it.
 
