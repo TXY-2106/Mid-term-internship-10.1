@@ -5,4 +5,4 @@
 | 文件 | 说明 |
 | --- | --- |
 | `排队状态监测器项目中期评审会议纪要.pdf` | 中期评审会议纪要，含教师意见与待办事项 |
-| `Minutes of the mid meeting.pdf` | same with `排队状态监测器项目中期评审会议纪要.docx` |
+| `Minutes of the mid meeting.pdf` | same with `排队状态监测器项目中期评审会议纪要.pdf` |
