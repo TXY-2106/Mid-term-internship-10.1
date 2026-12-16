@@ -4,9 +4,12 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `排队状态监测器_测试记录表.docx` | 中文版记录表，含操作步骤、记录表格与签字栏 |
-| `Queue status monitor test record sheet.docx` | 英文版记录表，内容与中文版一致 |
+| `排队状态监测器_测试记录表.pdf` | 中文版记录表，含操作步骤、记录表格与签字栏 |
+| `Queue status monitor test record sheet.pdf` | same with '排队状态监测器_测试记录表.pdf' |
+| `排队状态监测器——后期测试方案.pdf` | 测试方案 |
+| `post-testing plan.pdf` | same with '排队状态监测器——后期测试方案' |
 | `排队状态监测器_维修报告.pdf` | DS3231 无法识别故障的维修记录，含时间线、原因分析与修复措施 |
+| `Queue Status Monitor_Maintenance Report.pdf` | same with '排队状态监测器_维修报告.pdf' |
 | `data/` | 从 SD 卡导出的原始 CSV |
 
 测试记录表共 5 个板块、24 项：
