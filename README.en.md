@@ -146,10 +146,3 @@ The 32 GB card is used because one was already available, not because that capac
 - [Fabrication files (Gerber / 3D render / PCB preview)](https://github.com/TXY-2106/Mid-term-internship-10.1/tree/main/hardware/制版文件)
 
 </details>
-
-<details>
-<summary><b>5. Documentation Index</b></summary>
-
-- [Documentation index](https://github.com/TXY-2106/Mid-term-internship-10.1/blob/main/docs/README.md)
-
-</details>
